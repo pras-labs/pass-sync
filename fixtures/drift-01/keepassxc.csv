@@ -1,6 +1,6 @@
 "Group","Title","Username","Password","URL","Notes","TOTP","Icon","Last Modified","Created"
-"Root","GitHub","pras-demo","gh-pass-1!","https://github.com/login","","JBSWY3DPEHPK3PXP","0","2026-11-01T10:00:00Z","2026-01-01T10:00:00Z"
-"Root","AWS Console","admin-demo","aws-old-pass","https://signin.aws.amazon.com","","","0","2026-11-01T10:00:00Z","2026-01-01T10:00:00Z"
+"Root/Dev","GitHub","pras-demo","gh-pass-1!","https://github.com/login","","JBSWY3DPEHPK3PXP","0","2026-11-01T10:00:00Z","2026-01-01T10:00:00Z"
+"Root/Work/Cloud","AWS Console","admin-demo","aws-old-pass","https://signin.aws.amazon.com","","","0","2026-11-01T10:00:00Z","2026-01-01T10:00:00Z"
 "Root","Netflix","family@example.test","nf-pass-1","https://www.netflix.com/login","shared plan","","0","2026-11-01T10:00:00Z","2026-01-01T10:00:00Z"
 "Root","Mail","pras@example.test","mail-pass-1","https://mail.example.test","","KRSXG5CTMVRXEZLU","0","2026-11-01T10:00:00Z","2026-01-01T10:00:00Z"
 "Root","Wiki","pras","wiki-pass-1","https://wiki.example.test","","","0","2026-11-01T10:00:00Z","2026-01-01T10:00:00Z"
