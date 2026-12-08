@@ -1,0 +1,5 @@
+# fixtures contain FAKE data only. Never commit a real export.
+*.kdbx
+real/
+exports/
+out/
