@@ -1,0 +1,160 @@
+{
+  "encrypted": false,
+  "folders": [],
+  "items": [
+    {
+      "id": "00000000-0000-0000-0000-000000000000",
+      "type": 1,
+      "name": "GitHub",
+      "notes": null,
+      "favorite": false,
+      "folderId": null,
+      "reprompt": 0,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "https://github.com/login"
+          }
+        ],
+        "username": "pras-demo",
+        "password": "gh-pass-1!",
+        "totp": "JBSWY3DPEHPK3PXP"
+      },
+      "revisionDate": "2026-11-01T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "type": 1,
+      "name": "AWS Console",
+      "notes": null,
+      "favorite": false,
+      "folderId": null,
+      "reprompt": 0,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "https://signin.aws.amazon.com"
+          }
+        ],
+        "username": "admin-demo",
+        "password": "aws-NEW-pass-2",
+        "totp": null
+      },
+      "revisionDate": "2026-12-01T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "type": 1,
+      "name": "Demo Bank",
+      "notes": "PIN hint in safe",
+      "favorite": false,
+      "folderId": null,
+      "reprompt": 0,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "https://bank.example.test"
+          }
+        ],
+        "username": "pras.demo",
+        "password": "bank-pass-1",
+        "totp": null
+      },
+      "revisionDate": "2026-11-01T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "type": 1,
+      "name": "Mail",
+      "notes": null,
+      "favorite": false,
+      "folderId": null,
+      "reprompt": 0,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "https://mail.example.test"
+          }
+        ],
+        "username": "pras@example.test",
+        "password": "mail-pass-1",
+        "totp": "KRSXG5CTMVRXEZLU"
+      },
+      "revisionDate": "2026-11-01T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "type": 1,
+      "name": "Wiki",
+      "notes": null,
+      "favorite": false,
+      "folderId": null,
+      "reprompt": 0,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "https://wiki.example.test"
+          }
+        ],
+        "username": "pras",
+        "password": "wiki-pass-1",
+        "totp": null
+      },
+      "revisionDate": "2026-11-01T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "type": 1,
+      "name": "NAS Admin",
+      "notes": null,
+      "favorite": false,
+      "folderId": null,
+      "reprompt": 0,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "https://nas.example.test:5001"
+          }
+        ],
+        "username": "admin",
+        "password": "nas-pass-1",
+        "totp": null
+      },
+      "revisionDate": "2026-11-01T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "type": 1,
+      "name": "NAS Admin",
+      "notes": "second NAS, same title",
+      "favorite": false,
+      "folderId": null,
+      "reprompt": 0,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "https://nas2.example.test:5001"
+          }
+        ],
+        "username": "admin",
+        "password": "nas-pass-2",
+        "totp": null
+      },
+      "revisionDate": "2026-11-01T10:00:00Z"
+    }
+  ]
+}
